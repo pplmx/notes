@@ -1,0 +1,45 @@
+{{/*
+Copy of the Stack v4 theme's layouts/_markup/render-image.html with one change:
+a destination that is not a page resource keeps its relative form instead of
+being emitted verbatim.
+
+Posts are converted by an upstream pipeline and reference images from
+static/assets/ as `assets/foo.png`. Emitting that verbatim resolves it against
+the page URL (e.g. /posts/foo/assets/foo.png) and 404s; resolving it from the
+site root matches how those files are published and how the v3 theme behaved.
+*/}}
+{{- $image := partial "helper/image" (dict "Resources" .Page.Resources "Image" .Destination "Context" .Page) -}}
+{{- $alt := .PlainText | safeHTML -}}
+{{- $title := .Title | markdownify -}}
+
+{{/* There are some types of images that don't have width and height attributes, such as SVG */}}
+{{- $galleryImage := and $image.Height $image.Width -}}
+
+{{- $attributes := dict -}}
+{{- if $galleryImage -}}
+    {{- $attributes = (dict
+        "data-flex-grow" (div (mul $image.Width 100) $image.Height)
+        "data-flex-basis" (printf "%dpx" (div (mul $image.Width 240) $image.Height))
+    ) -}}
+{{- end -}}
+
+{{- $permalink := $image.Permalink -}}
+{{- if not $image.Resource -}}
+    {{- $permalink = $permalink | relURL | safeURL -}}
+{{- end -}}
+
+{{ partial "helper/responsive-image" (dict
+    "Resource" $image.Resource
+    "Widths" (cond .Page.Site.Params.ImageProcessing.Content.Enabled .Page.Site.Params.ImageProcessing.Content.Widths nil)
+    "Attributes" (merge $attributes (dict
+        "src" $permalink
+        "width" $image.Width
+        "height" $image.Height
+        "alt" $alt
+        "title" $title
+        "data-title-escaped" ($title | htmlEscape)
+        "class" (cond $galleryImage "gallery-image" "")
+        "loading" "lazy"
+        "sizes" "(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px"
+    ))
+) }}

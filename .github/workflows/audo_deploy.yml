@@ -18,11 +18,10 @@ jobs:
             -   name: Setup Hugo
                 uses: peaceiris/actions-hugo@v3
                 with:
-                    # Pinned: Hugo 0.170.0 dropped LibSass and the extended edition, and 0.171.0
-                    # removed .Site.Data, which theme Stack v3 still uses. Theme v4 upgrade is
-                    # required before moving past this version.
-                    hugo-version: '0.169.0'
-                    extended: true
+                    # Since Hugo 0.170.0 there is a single edition (no extended) and Dart Sass is
+                    # the only Sass transpiler, so it has to be installed separately.
+                    hugo-version: 'latest'
+                    dart-sass-version: '1.108.2'
 
             -   run: hugo --minify -F
 

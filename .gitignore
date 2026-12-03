@@ -23,6 +23,9 @@
 /public/
 /resources/_gen/
 
+# Emitted by js.Build; contains absolute paths to the module cache
+/assets/jsconfig.json
+
 # Executable may be added to repository
 hugo.exe
 hugo.darwin

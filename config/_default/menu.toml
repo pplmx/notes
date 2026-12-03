@@ -14,6 +14,7 @@ url = "https://github.com/pplmx"
 
 [social.params]
 icon = "brand-github"
+newTab = true
 
 [[social]]
 identifier = "twitter"
@@ -22,3 +23,4 @@ url = "https://twitter.com"
 
 [social.params]
 icon = "brand-twitter"
+newTab = true

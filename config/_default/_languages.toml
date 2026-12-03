@@ -1,5 +1,5 @@
 [en]
-languageName = "English"
-languagedirection = "ltr"
+label = "English"
+direction = "ltr"
 title = "Aurora"
 weight = 1
