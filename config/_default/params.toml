@@ -1,7 +1,5 @@
 # Pages placed under these sections will be shown on homepage and archive page.
 mainSections = ["posts"]
-# Output page's full content in RSS.
-rssFullContent = true
 # Served from static/, so the URL path is used as is.
 favicon = "/images/favicon.png"
 
@@ -19,14 +17,8 @@ subtitle = "To infinity and beyond."
 # Served from static/, so the URL path is used as is.
 avatar = "/images/favicon.png"
 
-[article]
-headingAnchor = false
-math = false
-readingTime = true
-
 [article.license]
 enabled = true
-default = "Licensed under CC BY-NC-SA 4.0"
 
 ## Widgets
 [widgets]
@@ -38,88 +30,7 @@ homepage = [
 ]
 page = [{ type = "toc" }]
 
-[opengraph.twitter]
-site = ""
-card = "summary_large_image"
-
-[colorScheme]
-toggle = true
-default = "auto"
-
-[imageProcessing.content]
-enabled = true
-
 ## Comments
+# The theme enables comments by default; keep this override to disable them.
 [comments]
 enabled = false
-provider = "gitalk"
-
-[comments.disqusjs]
-shortname = ""
-apiUrl = ""
-apiKey = ""
-admin = ""
-adminLabel = ""
-
-[comments.utterances]
-repo = ""
-issueTerm = "pathname"
-label = ""
-
-[comments.remark42]
-host = ""
-site = ""
-locale = ""
-
-[comments.vssue]
-platform = ""
-owner = ""
-repo = ""
-clientId = ""
-clientSecret = ""
-autoCreateIssue = false
-
-[comments.waline]
-serverURL = ""
-lang = ""
-visitor = ""
-avatar = ""
-emoji = ["https://cdn.jsdelivr.net/gh/walinejs/emojis/weibo"]
-requiredMeta = ["name", "email", "url"]
-placeholder = ""
-
-[comments.waline.locale]
-admin = "Admin"
-
-[comments.twikoo]
-envId = ""
-region = ""
-path = ""
-lang = ""
-
-[comments.cactus]
-defaultHomeserverUrl = "https://matrix.cactus.chat:8448"
-serverName = "cactus.chat"
-siteName = ""
-
-[comments.giscus]
-repo = ""
-repoID = ""
-category = ""
-categoryID = ""
-mapping = ""
-lightTheme = ""
-darkTheme = ""
-reactionsEnabled = 1
-emitMetadata = 0
-
-[comments.gitalk]
-owner = ""
-admin = ""
-repo = ""
-clientID = ""
-clientSecret = ""
-
-[comments.cusdis]
-host = ""
-id = ""

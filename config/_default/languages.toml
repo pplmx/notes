@@ -1,5 +1,5 @@
 [en]
 label = "English"
 direction = "ltr"
-title = "Aurora"
+locale = "en-us"
 weight = 1

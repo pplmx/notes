@@ -1,12 +1,4 @@
-# Configure main menu and social menu
-#[[main]]
-#identifier = "home"
-#name = "Home"
-#url = "/"
-#[main.params]
-#icon = "home"
-#newtab = true
-
+# Social links shown in the sidebar
 [[social]]
 identifier = "github"
 name = "GitHub"
@@ -14,13 +6,4 @@ url = "https://github.com/pplmx"
 
 [social.params]
 icon = "brand-github"
-newTab = true
-
-[[social]]
-identifier = "twitter"
-name = "Twitter"
-url = "https://twitter.com"
-
-[social.params]
-icon = "brand-twitter"
 newTab = true
