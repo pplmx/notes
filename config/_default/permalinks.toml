@@ -1,2 +1,5 @@
-# Permalinks format of each content section
-page = "/:slug/"
+# Standalone pages under content/page/ are served at the site root, matching
+# the current URLs (/links/, /archives/, /search/). Posts keep Hugo's default
+# /posts/<slug>/ URL.
+[permalinks.page]
+page = '/:slug/'
