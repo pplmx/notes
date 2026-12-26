@@ -19,7 +19,7 @@ title: Let's deeply understand how to run a container
 
 ![Introducing Docker Engine 18.09 - Docker Blog](assets/DockerEngineDiagram-1.png)
 
-[Referenced from here.](https://mkdev.me/en/posts/the-tool-that-really-runs-your-containers-deep-dive-into-runc-and-oci-specifications)
+[Referenced from here.](https://docs.docker.com/engine/storage/containerd/)
 
 ![Differ Container](assets/differ-container.png)
 

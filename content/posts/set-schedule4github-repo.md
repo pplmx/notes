@@ -59,4 +59,4 @@ jobs:
 
 > Note: GitHub pauses scheduled workflows in any repository with no activity for 60+ days (announced 2024). To keep the daily commit alive, make sure something else pushes to the repo periodically (or re-enable the workflow in Settings → Actions when it gets disabled).
 
-For the complete project, you can follow [here](https://github.com/pplmx/galaxy).
+For a working example, see the [GitHub Actions schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).

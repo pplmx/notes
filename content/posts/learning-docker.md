@@ -224,7 +224,7 @@ Docker’s networking subsystem is pluggable, using drivers. Several drivers exi
   See [Macvlan networks](https://docs.docker.com/network/macvlan/).
 - `none`: For this container, disable all networking. Usually used in conjunction with a custom network driver. `none` is not available for swarm
   services. See [disable container networking](https://docs.docker.com/network/none/).
-- [Network plugins](https://docs.docker.com/engine/extend/plugins_services/): You can install and use third-party network plugins with Docker. These
+- [Network plugins](https://docs.docker.com/engine/extend/legacy_plugins/): You can install and use third-party network plugins with Docker. These
   plugins are available from [Docker Hub](https://hub.docker.com/search?category=network&q=&type=plugin) or from third-party vendors. See the vendor’s
   documentation for installing and using a given network plugin.
 
