@@ -2,4 +2,4 @@ module github.com/pplmx/yoooo.fun
 
 go 1.23
 
-require github.com/CaiJimmy/hugo-theme-stack/v4 v4.0.3 // indirect
+require github.com/CaiJimmy/hugo-theme-stack/v4 v4.0.4 // indirect
