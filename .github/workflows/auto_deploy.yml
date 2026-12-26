@@ -4,23 +4,27 @@ on:
     workflow_dispatch:
     push:
         branches:
-            - main  # Set a branch to deploy
+            - main
+
+permissions:
+    contents: write
+
+concurrency:
+    group: pages
+    cancel-in-progress: false
 
 jobs:
     deploy:
         runs-on: ubuntu-26.04
         steps:
             -   uses: actions/checkout@v7
-                with:
-                    submodules: recursive  # Fetch the Docsy theme
-                    fetch-depth: 0         # Fetch all history for .GitInfo and .Lastmod
 
             -   name: Setup Hugo
                 uses: peaceiris/actions-hugo@v3
                 with:
                     # Since Hugo 0.170.0 there is a single edition (no extended) and Dart Sass is
                     # the only Sass transpiler, so it has to be installed separately.
-                    hugo-version: 'latest'
+                    hugo-version: '0.173.1'
                     dart-sass-version: '1.108.2'
 
             -   run: hugo --minify -F
