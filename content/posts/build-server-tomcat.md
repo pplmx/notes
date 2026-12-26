@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2017-10-13T10:31:14Z
+date: 2017-10-13T10:31:14+08:00
 description: install tomcat on linux
 keywords: tomcat, linux, centos7
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - java
     - linux

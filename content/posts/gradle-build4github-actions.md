@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-04-26T15:21:04Z
+date: 2020-04-26T15:21:04+08:00
 description: Configure a modern Gradle build on GitHub Actions with gradle/actions/setup-gradle
 keywords: gradle, github actions, java, build, setup-gradle
-lastmod: 2026-08-13T00:00:00Z
+lastmod: 2026-08-13T00:00:00+08:00
 tags:
     - gradle
     - github-actions

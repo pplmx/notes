@@ -1,10 +1,10 @@
 ---
 categories:
     - shell
-date: 2020-04-26T15:21:38Z
+date: 2020-04-26T15:21:38+08:00
 description: expand IPv6
 keywords: expand, IPv6, shell
-lastmod: 2020-04-26T15:30:42Z
+lastmod: 2020-04-26T15:30:42+08:00
 tags:
     - IPv6
     - shell

@@ -1,10 +1,10 @@
 ---
 categories:
     - infrastructure
-date: 2025-01-25T14:30:00Z
+date: 2025-01-25T14:30:00+08:00
 description: End-to-end automated Kubernetes cluster deployment solution using KVM virtualization and infrastructure-as-code practices.
 keywords: kubernetes automation, kvm deployments, infrastructure-as-code, cluster orchestration, cloud-init, virsh
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - kubernetes
     - kvm

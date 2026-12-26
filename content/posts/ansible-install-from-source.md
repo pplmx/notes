@@ -1,10 +1,10 @@
 ---
 categories:
     - automation
-date: 2020-04-30T09:55:47Z
+date: 2020-04-30T09:55:47+08:00
 description: Let's install a software from source in Ansible
 keywords: ansible, install from source, lldpd
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - ansible
     - linux

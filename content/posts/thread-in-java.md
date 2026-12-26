@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-05-15T14:55:38Z
+date: 2020-05-15T14:55:38+08:00
 description: Let's learn and create thread in Java.
 keywords: thread, multi-thread, os, java
-lastmod: 2020-05-15T15:25:01Z
+lastmod: 2020-05-15T15:25:01+08:00
 tags:
     - thread
     - java

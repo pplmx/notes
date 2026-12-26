@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-04-30T16:12:37Z
+date: 2020-04-30T16:12:37+08:00
 description: Let's learn what's singleton
 keywords: singleton, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - creational

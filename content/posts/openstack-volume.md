@@ -1,10 +1,10 @@
 ---
 categories:
     - openstack
-date: 2020-07-24T15:18:53Z
+date: 2020-07-24T15:18:53+08:00
 description: Update QoS by OpenStack CLi
 keywords: OpenStack, cinder, storage, volume
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - storage
     - linux

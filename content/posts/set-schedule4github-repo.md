@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-04-25T21:58:58Z
+date: 2020-04-25T21:58:58+08:00
 description: Let's start a simple schedule in github actions.
 keywords: schedule, github actions
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - schedule
     - github-actions

@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-04-13T17:28:36Z
+date: 2023-04-13T17:28:36+08:00
 description: how to enable https for traefik and make browsers trust HTTPS
 keywords: SSL,HTTPS,docker,traefik,openssl,certificates,proxy,custom domain,self-signed certificate
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - ssl
     - docker

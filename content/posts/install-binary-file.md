@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2023-03-10T16:45:12Z
+date: 2023-03-10T16:45:12+08:00
 description: install golang and node binary packages on Unix-like systems
 keywords: binary,linux,go,node
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - binary
     - linux

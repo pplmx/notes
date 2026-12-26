@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-06-12T16:49:39Z
+date: 2020-06-12T16:49:39+08:00
 description: Let's begin to learn what's State Pattern.
 keywords: state pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - behavioral

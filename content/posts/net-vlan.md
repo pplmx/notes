@@ -1,10 +1,10 @@
 ---
 categories:
     - network
-date: 2020-04-18T21:20:37Z
+date: 2020-04-18T21:20:37+08:00
 description: What's VLAN?
 keywords: vlan
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - device
     - network

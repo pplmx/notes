@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2020-09-03T09:06:03Z
+date: 2020-09-03T09:06:03+08:00
 description: You should invoke super().__init__() for every class.
 keywords: __init__, init, inherit, multi-inherit, python
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - python
     - OOP

@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2017-10-13T11:10:44Z
+date: 2017-10-13T11:10:44+08:00
 description: install zsh on linux
 keywords: zsh, linux
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - linux
     - shell

@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-03-22T21:10:26Z
+date: 2020-03-22T21:10:26+08:00
 description: Difference between POP and OOP
 keywords: OOP, POP
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - OOP
     - general

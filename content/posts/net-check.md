@@ -1,7 +1,7 @@
 ---
 categories:
     - network
-date: 2023-11-24T10:45:42Z
+date: 2023-11-24T10:45:42+08:00
 description: Network Availability on Linux and Windows.
 keywords:
     - network
@@ -13,7 +13,7 @@ keywords:
     - Test-NetConnection
     - powershell
     - pwsh
-lastmod: 2023-11-24T10:45:42Z
+lastmod: 2023-11-24T10:45:42+08:00
 tags:
     - network
     - linux

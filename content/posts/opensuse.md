@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2020-05-09T17:15:26Z
+date: 2020-05-09T17:15:26+08:00
 description: Some Info about SUSE
 keywords: opensuse, zypper
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - opensuse
     - linux

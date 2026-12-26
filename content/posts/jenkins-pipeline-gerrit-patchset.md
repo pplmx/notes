@@ -1,7 +1,7 @@
 ---
 categories:
     - ci
-date: 2024-04-11T14:25:42Z
+date: 2024-04-11T14:25:42+08:00
 description: Get Patchset Number from a Gerrit Event in a Jenkins Pipeline
 keywords:
     - ci
@@ -9,7 +9,7 @@ keywords:
     - gerrit
     - pipeline
     - groovy
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - ci
     - jenkins

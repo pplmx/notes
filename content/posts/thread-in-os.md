@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-05-15T14:55:32Z
+date: 2020-05-15T14:55:32+08:00
 description: Let's learn What's thread.
 keywords: thread, multi-thread, os
-lastmod: 2020-05-15T15:25:01Z
+lastmod: 2020-05-15T15:25:01+08:00
 tags:
     - thread
     - os

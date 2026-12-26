@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2024-01-13T11:18:20Z
+date: 2024-01-13T11:18:20+08:00
 description: Bootstrap a CentOS 7 server — 历史参考（CentOS 7 已于 2024-06-30 EOL）
 keywords: zsh, linux, centos7, eol, historical
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - linux
     - centos

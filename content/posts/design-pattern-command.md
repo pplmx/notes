@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-06-15T13:57:46Z
+date: 2020-06-15T13:57:46+08:00
 description: Let's begin to learn what's Command Pattern.
 keywords: command pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - behavioral

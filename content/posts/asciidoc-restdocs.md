@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-04-27T15:02:01Z
+date: 2020-04-27T15:02:01+08:00
 description: integrate asciidoc with spring restdocs
 keywords: spring, springboot, restdocs, asciidoc,
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - spring
     - restdocs

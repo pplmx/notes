@@ -1,10 +1,10 @@
 ---
 categories:
     - 哲学诗学 | Philosophical Poetics
-date: 2025-02-17T21:30:00Z
+date: 2025-02-17T21:30:00+08:00
 description: 八种离经叛道的意识假说，从高维投影到BUG神学的认知革命 | Eight heretical hypotheses reconstructing consciousness from higher dimensions to bug theology
 keywords: 微生物量子纠缠 microbial quantum entanglement, 数字来世 digital afterlife, 废料天国 scrap nirvana
-lastmod: 2025-02-17T21:30:00Z
+lastmod: 2025-02-17T21:30:00+08:00
 tags:
     - 拓扑灵魂(topological-soul)
     - 暗物质意识(dark-matter-consciousness)

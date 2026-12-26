@@ -1,10 +1,10 @@
 ---
 categories:
     - network
-date: 2020-09-16T10:53:10Z
+date: 2020-09-16T10:53:10+08:00
 description: HTTP Evolution in 1.0, 2.0, 3.0
 keywords: http/1.0, http/1.1, http/2.0, http/3.0
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - http
     - network

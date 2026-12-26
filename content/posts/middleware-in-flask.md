@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2020-09-18T11:14:26Z
+date: 2020-09-18T11:14:26+08:00
 description: Implement middleware in Flask
 keywords: flask, wsgi, middleware, django
-lastmod: 2020-11-11T16:31:07Z
+lastmod: 2020-11-11T16:31:07+08:00
 tags:
     - flask
     - wsgi

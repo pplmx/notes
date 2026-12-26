@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-06-16T15:51:51Z
+date: 2020-06-16T15:51:51+08:00
 description: Let's begin to learn what's Interpreter Pattern.
 keywords: interpreter pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - behavioral

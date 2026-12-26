@@ -1,10 +1,10 @@
 ---
 categories:
     - algorithm
-date: 2017-12-14T11:09:39Z
+date: 2017-12-14T11:09:39+08:00
 description: implement BPNN by python
 keywords: BP, Neural Network, python
-lastmod: 2023-08-18T12:31:07Z
+lastmod: 2023-08-18T12:31:07+08:00
 tags:
     - python
     - classification

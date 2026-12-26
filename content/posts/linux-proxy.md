@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2020-04-18T21:00:15Z
+date: 2020-04-18T21:00:15+08:00
 description: set proxy for linux
 keywords: linux, proxy
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - proxy
     - linux

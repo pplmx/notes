@@ -1,10 +1,10 @@
 ---
 categories:
     - database
-date: 2020-06-23T08:57:45Z
+date: 2020-06-23T08:57:45+08:00
 description: What are the difference among delete, truncate and drop?
 keywords: delete, truncate, drop, DDL, DML
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - sql
     - mysql

@@ -1,7 +1,7 @@
 ---
 categories:
     - golang
-date: 2023-11-24T10:25:42Z
+date: 2023-11-24T10:25:42+08:00
 description: Let's investigate why go build/test are so slow on Windows.
 keywords:
     - golang
@@ -11,7 +11,7 @@ keywords:
     - test
     - build slow
     - test slow
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - golang
     - windows

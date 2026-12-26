@@ -1,10 +1,10 @@
 ---
 categories:
     - automation
-date: 2020-04-30T09:59:05Z
+date: 2020-04-30T09:59:05+08:00
 description: Let's run a specified role in Ansible
 keywords: ansible, role, tags, lldp, lldpd
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - ansible
     - lldp

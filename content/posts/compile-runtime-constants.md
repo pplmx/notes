@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-05-16T21:32:52Z
+date: 2020-05-16T21:32:52+08:00
 description: What's compile-time and runtime constants in Java?
 keywords: constants, runtime, compile, compile time
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - java
     - compile

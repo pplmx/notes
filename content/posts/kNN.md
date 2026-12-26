@@ -1,10 +1,10 @@
 ---
 categories:
     - algorithm
-date: 2017-12-14T10:51:53Z
+date: 2017-12-14T10:51:53+08:00
 description: implement kNN by python
 keywords: kNN, python
-lastmod: 2020-11-11T16:31:07Z
+lastmod: 2020-11-11T16:31:07+08:00
 tags:
     - python
     - classification

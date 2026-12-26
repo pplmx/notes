@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2024-02-28T21:47:20Z
+date: 2024-02-28T21:47:20+08:00
 description: How to use node 18/20 on CentOS 7
 keywords: node, 18, 20, glibc, linux, centos7, libstdc++
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - linux
     - centos

@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2020-04-25T21:55:12Z
+date: 2020-04-25T21:55:12+08:00
 description: Use uv to install and switch between multiple Python versions in Linux
 keywords: uv, python, version management, pyenv, multi versions
-lastmod: 2026-08-13T00:00:00Z
+lastmod: 2026-08-13T00:00:00+08:00
 tags:
     - python
     - uv

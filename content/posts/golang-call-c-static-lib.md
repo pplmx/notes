@@ -1,7 +1,7 @@
 ---
 categories:
     - golang
-date: 2023-11-24T10:29:42Z
+date: 2023-11-24T10:29:42+08:00
 description: Here is a quick start for call c-static-lib in Go on Windows(MinGW)/Linux.
 keywords:
     - golang
@@ -14,7 +14,7 @@ keywords:
     - mingw
     - windows
     - linux
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - golang
     - cgo

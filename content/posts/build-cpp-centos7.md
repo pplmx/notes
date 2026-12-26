@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-03-10T16:58:34Z
+date: 2023-03-10T16:58:34+08:00
 description: build cpp project with gcc 11 on CentOS7 image
 keywords: cpp,gcc11,centos7
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - cpp
     - linux

@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2020-05-08T16:20:48Z
+date: 2020-05-08T16:20:48+08:00
 description: How to understand class method and static method for a Java-er.
 keywords: classmethod, staticmethod, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - python
     - OOP

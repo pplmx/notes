@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2017-11-13T14:18:09Z
+date: 2017-11-13T14:18:09+08:00
 description: integrate mail service into springboot
 keywords: mail, springboot, spring, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - spring
     - java

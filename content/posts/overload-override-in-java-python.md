@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-04-25T21:56:25Z
+date: 2020-04-25T21:56:25+08:00
 description: What's difference between Override and Overload? In java, or Python.
 keywords: override, overload, difference, java, python
-lastmod: 2020-04-25T22:28:18Z
+lastmod: 2020-04-25T22:28:18+08:00
 tags:
     - java
     - python

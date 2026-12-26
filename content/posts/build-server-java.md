@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2017-10-13T09:48:25Z
+date: 2017-10-13T09:48:25+08:00
 description: install java on linux
 keywords: java, linux, jdk, centos
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - java
     - centos

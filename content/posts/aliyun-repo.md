@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-04-18T20:02:12Z
+date: 2020-04-18T20:02:12+08:00
 description: Some aliyun repo sources
 keywords: pip source, rpm repo, centos, ubuntu
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - repo
     - pip

@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-04-13T23:45:36Z
+date: 2023-04-13T23:45:36+08:00
 description: how to configure ldap based on traefik
 keywords: docker,traefik,proxy,ldap,user,https
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - docker
     - traefik

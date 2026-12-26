@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-03-24T20:55:10Z
+date: 2020-03-24T20:55:10+08:00
 description: alias git log & common git cmd
 keywords: git log, git submodules, list top n committers
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - git
     - general

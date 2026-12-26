@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2020-09-27T13:32:10Z
+date: 2020-09-27T13:32:10+08:00
 description: Install and manage Python with uv — no compiling from source needed
 keywords: uv, python, install python, no compile
-lastmod: 2026-08-13T00:00:00Z
+lastmod: 2026-08-13T00:00:00+08:00
 tags:
     - python
     - uv

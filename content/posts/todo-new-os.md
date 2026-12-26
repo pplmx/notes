@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2023-07-28T10:40:11Z
+date: 2023-07-28T10:40:11+08:00
 description: install some necessary tools for me on a new OS
 keywords: todo,tools,preparation,setup,pipx,cargo,scoop,winget
-lastmod: 2024-08-24T10:42:36Z
+lastmod: 2024-08-24T10:42:36+08:00
 tags:
     - todo
     - tools

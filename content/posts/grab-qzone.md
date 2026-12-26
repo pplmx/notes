@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2017-12-14T09:25:22Z
+date: 2017-12-14T09:25:22+08:00
 description: QZone 说说爬取与分析（历史方法，已随 2020 年后 QQ 空间改版失效，仅作学习参考）
 keywords: spider, python, scraping, selenium, wordcloud, qzone
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - spider
     - data analysis

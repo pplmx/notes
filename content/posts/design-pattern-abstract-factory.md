@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-05-22T13:28:40Z
+date: 2020-05-22T13:28:40+08:00
 description: Let's begin to learn what's Abstract Factory Pattern.
 keywords: abstract factory pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - creational

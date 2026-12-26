@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2024-02-28T21:45:20Z
+date: 2024-02-28T21:45:20+08:00
 description: Upgrade glibc from 2.17 to 2.31 on CentOS 7
 keywords: glibc, linux, centos7, libstdc++
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - linux
     - centos

@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2020-06-07T22:05:53Z
+date: 2020-06-07T22:05:53+08:00
 description: What's difference between __str__ and __repr__ ?
 keywords: __str__, __repr__, python
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - python
     - OOP

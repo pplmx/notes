@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-06-01T16:12:19Z
+date: 2020-06-01T16:12:19+08:00
 description: Let's begin to learn what's Observer Pattern.
 keywords: observer pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - behavioral

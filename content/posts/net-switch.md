@@ -1,10 +1,10 @@
 ---
 categories:
     - network
-date: 2020-04-18T21:08:13Z
+date: 2020-04-18T21:08:13+08:00
 description: What's switch?
 keywords: switch, trunk port, access port
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - device
     - network

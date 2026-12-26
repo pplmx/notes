@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2021-03-18T11:12:08Z
+date: 2021-03-18T11:12:08+08:00
 description: By PPA, to install the latest
 keywords: apt, apt-get, git, jdk, gradle
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - ubuntu
     - linux

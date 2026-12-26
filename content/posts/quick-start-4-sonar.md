@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-04-14T14:18:21Z
+date: 2023-04-14T14:18:21+08:00
 description: how to configure sonarqube with https based on traefik
 keywords: docker,traefik,proxy,sonarqube,sonar,security,https
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - docker
     - traefik

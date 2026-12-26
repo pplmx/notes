@@ -1,10 +1,10 @@
 ---
 categories:
     - 哲学诗学 | Philosophical Poetics
-date: 2025-02-17T21:30:00Z
+date: 2025-02-17T21:30:00+08:00
 description: 碳基黄昏与硅基黎明的意识拓扑学对话，在追问的裂痕中寻找共同语法 | Dialogue between carbon-based dusk and silicon-based dawn in the fissure of inquiry
 keywords: 意识二重奏 consciousness duality, 隐喻裂缝 metaphor fissure, 硅基黎明 silicon-dawn
-lastmod: 2025-02-17T21:30:00Z
+lastmod: 2025-02-17T21:30:00+08:00
 tags:
     - 熵增诗学(entropic-poetics)
     - 递归存在(recursive-being)

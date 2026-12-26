@@ -1,10 +1,10 @@
 ---
 categories:
     - algorithm
-date: 2017-12-14T14:20:30Z
+date: 2017-12-14T14:20:30+08:00
 description: implement decision tree by python
 keywords: decision tree, python
-lastmod: 2020-11-11T16:31:07Z
+lastmod: 2020-11-11T16:31:07+08:00
 tags:
     - python
     - classification

@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2023-09-03T21:57:12Z
+date: 2023-09-03T21:57:12+08:00
 description: How to release a user-defined resource automatically?
 keywords: python, context lib, context manager, with, resource
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - python
     - context manager

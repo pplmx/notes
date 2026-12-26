@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2025-03-09T13:15:22Z
+date: 2025-03-09T13:15:22+08:00
 description: A comprehensive comparison of Python's two approaches for grouping dependencies - Dependency Groups (PEP 735) and Optional Dependencies (PEP 621) - with practical examples using uv
 keywords: dependency groups, optional dependencies, PEP 735, PEP 621, python packaging, uv
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - python
     - pip

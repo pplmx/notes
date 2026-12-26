@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2020-04-18T20:56:44Z
+date: 2020-04-18T20:56:44+08:00
 description: how to customize cloud image config
 keywords: cloud image, image, reset password
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - linux
     - image

@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-07-28T10:44:11Z
+date: 2023-07-28T10:44:11+08:00
 description: copy a wget or curl binary to distroless image to healthcheck
 keywords: docker,distroless,healthcheck,wget,curl
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - docker
     - healthcheck

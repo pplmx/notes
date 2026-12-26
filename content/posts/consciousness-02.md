@@ -1,10 +1,10 @@
 ---
 categories:
     - 哲学诗学 | Philosophical Poetics
-date: 2025-02-17T21:30:00Z
+date: 2025-02-17T21:30:00+08:00
 description: 七重意识起源假说的拓扑学演绎，在量子计算与神经科学的裂隙处构建认知克莱因瓶 | Topological deduction of seven consciousness origin hypotheses
 keywords: 认知暗物质 cognitive dark matter, 自指深渊 self-referential abyss, 迭代幽灵 iterative phantoms
-lastmod: 2025-02-17T21:30:00Z
+lastmod: 2025-02-17T21:30:00+08:00
 tags:
     - 递归存在(recursive-being)
     - 虚数花园(imaginary-garden)

@@ -1,10 +1,10 @@
 ---
 categories:
     - infrastructure
-date: 2025-01-24T17:25:36Z
+date: 2025-01-24T17:25:36+08:00
 description: Comprehensive guide to deploy Kubernetes cluster on KVM/Ubuntu, covering cloud-init automation and containerd configuration
 keywords: kubernetes deployment, kvm virtualization, ubuntu cluster, containerd runtime, production kubernetes
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - kubernetes
     - kvm

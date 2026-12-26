@@ -1,10 +1,10 @@
 ---
 categories:
     - database
-date: 2024-03-13T15:47:20Z
+date: 2024-03-13T15:47:20+08:00
 description: Use mysqldump to export data from MySQL/MariaDB, and make it compatible with SQLite
 keywords: mysqldump, export, sqlite, mysql, mariadb
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - mysql
     - sql

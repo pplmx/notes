@@ -1,15 +1,15 @@
 ---
 categories:
     - mosp
-date: 2024-10-01T18:47:20Z
+date: 2024-10-01T18:47:20+08:00
 description: A git hook manager for Rust projects
 keywords: git hooks, git hook manager, husky, husky-rs, Rust, Git management
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - git-hooks
     - husky
 title: My Open Source Project "husky-rs"
-weight: 98
+weight: -98
 ---
 
 

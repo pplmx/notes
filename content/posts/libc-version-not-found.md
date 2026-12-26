@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-07-28T10:48:32Z
+date: 2023-07-28T10:48:32+08:00
 description: use specific software version and specify system version
 keywords: docker,multi-stage,libc,musl,libstdc++,version-not-found
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - docker
     - libc

@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-03-10T17:05:11Z
+date: 2023-03-10T17:05:11+08:00
 description: create a specified network to fix the conflicts
 keywords: docker,network,container,compose,docker-compose
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - docker
     - network

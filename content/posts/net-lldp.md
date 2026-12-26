@@ -1,10 +1,10 @@
 ---
 categories:
     - network
-date: 2020-04-18T21:08:20Z
+date: 2020-04-18T21:08:20+08:00
 description: What's LLDP?
 keywords: lldp, TCP/IP
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - network
     - lldp

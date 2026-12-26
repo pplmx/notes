@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2017-10-13T08:33:23Z
+date: 2017-10-13T08:33:23+08:00
 description: install mysql 5.7 on centos 7 (historical, EOL); use mysql 8.4 LTS for new systems
 keywords: mysql, linux, mysql5.7, centos
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - mysql
     - linux

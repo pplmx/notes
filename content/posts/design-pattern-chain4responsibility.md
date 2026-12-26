@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-06-04T08:50:47Z
+date: 2020-06-04T08:50:47+08:00
 description: Let's begin to learn what's Chain of Responsibility Pattern.
 keywords: Chain of Responsibility Pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - behavioral

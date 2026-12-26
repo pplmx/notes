@@ -1,10 +1,10 @@
 ---
 categories:
     - network
-date: 2020-04-18T21:18:09Z
+date: 2020-04-18T21:18:09+08:00
 description: What's Trunk port?
 keywords: trunk port, switch
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - device
     - network

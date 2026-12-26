@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2020-09-18T11:14:09Z
+date: 2020-09-18T11:14:09+08:00
 description: Make your terminal more clear
 keywords: xshell, highlights, configuration
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - terminal
     - windows

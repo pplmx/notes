@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-03-10T17:00:42Z
+date: 2023-03-10T17:00:42+08:00
 description: build amd64 and arm64 images for multi-platform support
 keywords: linux,amd64,arm64,docker
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - linux
     - amd64

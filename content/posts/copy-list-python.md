@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2021-01-22T16:35:46Z
+date: 2021-01-22T16:35:46+08:00
 description: Let's understand what are the shallow-copy and deep-copy.
 keywords: copy, list, python, deep copy, shallow copy
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - python
     - general

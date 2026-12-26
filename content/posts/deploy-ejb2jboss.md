@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2019-10-23T20:28:20Z
+date: 2019-10-23T20:28:20+08:00
 description: deploy ejb with restful service to jboss
 keywords: ejb, restful, jboss, wildfly, jakarta
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - jboss
     - ejb

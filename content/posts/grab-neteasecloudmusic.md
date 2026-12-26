@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2017-12-14T10:13:45Z
+date: 2017-12-14T10:13:45+08:00
 description: spider netease music by python
 keywords: spider, python
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - spider
     - python

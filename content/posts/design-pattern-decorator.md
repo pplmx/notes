@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-05-24T21:12:03Z
+date: 2020-05-24T21:12:03+08:00
 description: Let's begin to learn what's Decorator Pattern.
 keywords: decorator pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - structural

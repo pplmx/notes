@@ -1,15 +1,15 @@
 ---
 categories:
     - mosp
-date: 2024-10-01T18:47:20Z
+date: 2024-10-01T18:47:20+08:00
 description: A project to generate boilerplate code for various programming languages with deep GitHub Actions integration
 keywords: template, boilerplate, GitHub Actions, CI/CD, automation, Rust, Go, Python, C++, CXX, CUDA, TypeScript
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - template
     - general
 title: My Open Source Project "template"
-weight: 99
+weight: -99
 ---
 
 

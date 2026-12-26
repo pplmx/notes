@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2019-10-09T20:21:45Z
+date: 2019-10-09T20:21:45+08:00
 description: deploy springboot war to jboss
 keywords: webflux, gradle, jboss, wildfly, spring boot
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - spring
     - gradle

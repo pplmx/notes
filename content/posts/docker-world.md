@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2021-03-31T14:48:04Z
+date: 2021-03-31T14:48:04+08:00
 description: Docker Architecture
 keywords: container, docker, dockerd, containerd, containerd-shim, runc
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - docker
     - linux

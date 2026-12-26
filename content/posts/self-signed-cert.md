@@ -1,10 +1,10 @@
 ---
 categories:
     - general
-date: 2023-03-10T17:33:32Z
+date: 2023-03-10T17:33:32+08:00
 description: create self-signed certificate
 keywords: rsa,openssl,certificates
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - ssl
     - security

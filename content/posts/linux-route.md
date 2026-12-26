@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2019-05-31T20:13:55Z
+date: 2019-05-31T20:13:55+08:00
 description: some linux route operations
 keywords: route, network, linux
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - network
     - linux

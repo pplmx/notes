@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2017-10-19T14:06:41Z
+date: 2017-10-19T14:06:41+08:00
 description: spring injection error
 keywords: spring, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - spring
     - java

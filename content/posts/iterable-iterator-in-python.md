@@ -1,10 +1,10 @@
 ---
 categories:
     - python
-date: 2020-05-06T16:16:51Z
+date: 2020-05-06T16:16:51+08:00
 description: What's Iterable, Iterator, Generator in Python?
 keywords: iterable, iterator, generator
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - python
     - OOP

@@ -1,10 +1,10 @@
 ---
 categories:
     - linux
-date: 2019-02-12T19:47:51Z
+date: 2019-02-12T19:47:51+08:00
 description: deploy hexo with nginx on centos
 keywords: nginx, centos, hexo, nodejs
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - hexo
     - nginx

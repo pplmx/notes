@@ -1,10 +1,10 @@
 ---
 categories:
     - docker
-date: 2023-04-16T12:18:36Z
+date: 2023-04-16T12:18:36+08:00
 description: how to enable http3 for traefik
 keywords: HTTP/3,http3,SSL,HTTPS,docker,traefik,openssl,certificates,proxy,custom domain,self-signed certificate
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - http3
     - ssl

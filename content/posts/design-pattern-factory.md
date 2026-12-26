@@ -1,10 +1,10 @@
 ---
 categories:
     - java
-date: 2020-05-21T13:34:16Z
+date: 2020-05-21T13:34:16+08:00
 description: Let's begin to learn what's Factory Pattern.
 keywords: factory pattern, design pattern, java
-lastmod: 2026-08-14T00:00:00Z
+lastmod: 2026-08-14T00:00:00+08:00
 tags:
     - design pattern
     - creational
