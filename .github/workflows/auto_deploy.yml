@@ -7,11 +7,16 @@ on:
             - main
 
 permissions:
+    # Required to publish the built site to the gh-pages branch.
     contents: write
 
 concurrency:
     group: pages
     cancel-in-progress: false
+
+# Keep date rendering deterministic across local builds and CI runners.
+env:
+    TZ: Asia/Shanghai
 
 jobs:
     deploy:
@@ -33,5 +38,5 @@ jobs:
                 uses: peaceiris/actions-gh-pages@v4
                 with:
                     github_token: ${{ secrets.GITHUB_TOKEN }}
-                    force_orphan: true
+                    # Keep gh-pages history rather than force-orphaning each deploy.
                     commit_message: ${{ github.event.head_commit.message }}

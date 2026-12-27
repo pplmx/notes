@@ -1,5 +1,7 @@
 # Pages placed under these sections will be shown on homepage and archive page.
 mainSections = ["posts"]
+# Keep feeds as summaries rather than republishing full article bodies.
+rssFullContent = false
 # Served from static/, so the URL path is used as is.
 favicon = "/images/favicon.png"
 
