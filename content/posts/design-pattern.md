@@ -51,21 +51,21 @@ To become a professional software developer, you must know at least some popular
     - [Bridge Pattern](https://blog.yoooo.fun/design-pattern-bridge.html)
     - [Composite Pattern](https://blog.yoooo.fun/design-pattern-composite.html)
     - [Decorator Pattern](https://blog.yoooo.fun/design-pattern-decorator.html)
-    - [Facade Pattern](https://blog.yoooo.fun)
-    - [Flyweight Pattern](https://blog.yoooo.fun)
-    - [Proxy Pattern](http://blog.yoooo.fun/design-pattern-proxy.html)
+    - Facade Pattern
+    - Flyweight Pattern
+    - [Proxy Pattern](https://blog.yoooo.fun/design-pattern-proxy.html)
 - Behavioral Design Pattern
     - [Chain Of Responsibility Pattern](https://blog.yoooo.fun/design-pattern-chain4responsibility.html)
     - [Command Pattern](https://blog.yoooo.fun/design-pattern-command.html)
     - [Interpreter Pattern](https://blog.yoooo.fun/design-pattern-interpreter.html)
     - [Iterator Pattern](https://blog.yoooo.fun/design-pattern-iterator.html)
-    - [Mediator Pattern](https://blog.yoooo.fun)
-    - [Memento Pattern](https://blog.yoooo.fun)
+    - Mediator Pattern
+    - Memento Pattern
     - [Observer Pattern](https://blog.yoooo.fun/design-pattern-observer.html)
     - [State Pattern](https://blog.yoooo.fun/design-pattern-state.html)
     - [Strategy Pattern](https://blog.yoooo.fun/design-pattern-strategy.html)
-    - [Template Pattern](https://blog.yoooo.fun)
-    - [Visitor Pattern](https://blog.yoooo.fun)
+    - Template Pattern
+    - Visitor Pattern
 
 ## 本系列文章
 - [Abstract Factory Pattern in Design Pattern](https://blog.yoooo.fun/design-pattern-abstract-factory.html)
