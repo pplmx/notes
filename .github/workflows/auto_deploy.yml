@@ -22,10 +22,10 @@ jobs:
     deploy:
         runs-on: ubuntu-26.04
         steps:
-            -   uses: actions/checkout@v7
+            -   uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
             -   name: Setup Hugo
-                uses: peaceiris/actions-hugo@v3
+                uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3
                 with:
                     # Since Hugo 0.170.0 there is a single edition (no extended) and Dart Sass is
                     # the only Sass transpiler, so it has to be installed separately.
@@ -35,7 +35,7 @@ jobs:
             -   run: hugo --minify -F
 
             -   name: Deploy
-                uses: peaceiris/actions-gh-pages@v4
+                uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
                 with:
                     github_token: ${{ secrets.GITHUB_TOKEN }}
                     # Keep gh-pages history rather than force-orphaning each deploy.
