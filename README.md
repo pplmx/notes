@@ -31,9 +31,10 @@ site and publishes it to the `gh-pages` branch.
 - `/404.html` is `noindex`, omits a canonical URL, and links back to the home page
   and the Hexo blog.
 - `/robots.txt` allows crawling and points to the Hugo sitemap.
-- RSS feeds use the theme's summary mode (`rssFullContent = false`) instead of
-  always embedding full article bodies, and pages use the System font stack
-  without Google Fonts requests.
+- RSS feeds prefer each post's frontmatter `description`, falling back to a
+  plain-text summary capped at 300 characters, so the feed stays small without
+  changing article content. Pages use the System font stack without Google Fonts
+  requests.
 - `timeZone` is pinned to `Asia/Shanghai` in Hugo config and `TZ` in the deploy
   workflow. Deployments preserve `gh-pages` history; `pages` concurrency
   prevents overlapping deployments.
