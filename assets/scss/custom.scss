@@ -1,0 +1,46 @@
+/* Local Stack overrides. */
+:root {
+    --base-font-family: var(--sys-font-family), sans-serif;
+}
+
+.not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-xl);
+}
+
+.not-found-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 var(--spacing-lg);
+    border: 1px solid transparent;
+    border-radius: var(--tag-border-radius);
+    background-color: var(--accent-color);
+    color: var(--accent-color-text);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.not-found-action:hover {
+    background-color: var(--accent-color-darker);
+    color: var(--accent-color-text);
+}
+
+.not-found-action--secondary {
+    border-color: var(--accent-color);
+    background-color: transparent;
+    color: var(--accent-color);
+}
+
+.not-found-action--secondary:hover {
+    background-color: var(--accent-color);
+    color: var(--accent-color-text);
+}
+
+.not-found-action:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}

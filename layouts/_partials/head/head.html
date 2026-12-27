@@ -1,0 +1,70 @@
+{{/*
+Local copy of Stack v4.0.4 layouts/_partials/head/head.html.
+
+The mirrored posts live at /posts/<slug>/ but their canonical source is the
+Hexo publication at https://blog.yoooo.fun/<source-stem>.html. Using the source
+file's BaseFileName keeps the original case (for example 2026-Winter and kNN).
+All other pages keep their normal Hugo canonical. The 404 page has its own
+noindex head block and intentionally has no canonical.
+*/}}
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+
+{{- $description := partialCached "data/description" . .RelPermalink -}}
+<meta name='description' {{ printf "content=%q" $description | safeHTMLAttr }}>
+{{- with .Keywords -}}
+    {{- $keywords := slice -}}
+    {{- $raw := . -}}
+    {{- if not (reflect.IsSlice $raw) -}}
+        {{- $raw = slice $raw -}}
+    {{- end -}}
+    {{- range $raw -}}
+        {{- range split (printf "%v" .) "," -}}
+            {{- with strings.TrimSpace . -}}
+                {{- $keywords = $keywords | append . -}}
+            {{- end -}}
+        {{- end -}}
+    {{- end -}}
+    {{- with $keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end -}}
+{{- end -}}
+
+{{- $title := partial "data/title" . -}}
+<title>{{ $title }}</title>
+
+{{- $canonical := .Permalink -}}
+{{- with .Params.canonicalUrl -}}
+    {{- $canonical = . -}}
+{{- end -}}
+{{- if and .IsPage (eq .Section "posts") -}}
+    {{- with .File -}}
+        {{- $canonical = printf "https://blog.yoooo.fun/%s.html" .BaseFileName -}}
+    {{- else -}}
+        {{- warnf "Post %s has no source file; using its Hugo permalink as canonical" .RelPermalink -}}
+    {{- end -}}
+{{- end -}}
+{{- $is404 := or (eq .Kind "404") (eq .RelPermalink "/404.html") -}}
+{{- if not $is404 -}}
+<link rel="canonical" href="{{ $canonical }}">
+{{- end -}}
+
+{{- partial "head/custom-font.html" . -}}
+{{- partial "head/style.html" . -}}
+{{- partial "head/script.html" . -}}
+{{- partial "head/opengraph/include.html" . -}}
+
+{{- range .AlternativeOutputFormats -}}
+    <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink | safeURL }}">
+{{- end -}}
+
+{{- $favicon := partial "helper/image" (dict "Image" .Site.Params.favicon "Resources" resources "Context" .) -}}
+{{ with $favicon }}
+    <link rel="shortcut icon" href="{{ .Permalink }}" />
+{{ end }}
+
+{{- if .Site.Params.cookies.enabled -}}
+    {{- partial "cookies/analytics.html" . -}}
+{{- else -}}
+    {{- template "_internal/google_analytics.html" . -}}
+{{- end -}}
+
+{{- partial "head/custom.html" . -}}

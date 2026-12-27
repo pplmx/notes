@@ -1,0 +1,44 @@
+{{ define "head" }}
+    <meta name="robots" content="noindex">
+{{ end }}
+
+{{ define "main" }}
+    <div class="not-found-card">
+        <h1 class="article-title">{{ T "notFound.title" }}</h1>
+        <h2 class="article-subtitle">{{ T "notFound.subtitle" }}</h2>
+        <div class="not-found-actions">
+            <a class="not-found-action" href="{{ .Site.Home.RelPermalink }}">Back to home</a>
+            <a class="not-found-action not-found-action--secondary" href="https://blog.yoooo.fun/">Visit the blog</a>
+        </div>
+    </div>
+
+    {{- $query := first 1 (where .Site.Pages "Layout" "==" "search") -}}
+    {{- with $query -}}
+        {{- $searchPage := index . 0 -}}
+        {{- with $searchPage -}}
+            <form action="{{ .RelPermalink }}" class="search-form widget" {{ with .OutputFormats.Get "json" -}}data-json="{{ .RelPermalink }}"{{- end }}>
+                <p>
+                    <label for="searchInput">{{ T "search.title" }}</label>
+                    <input id="searchInput" name="keyword" required placeholder="{{ T `search.placeholder` }}" aria-label="{{ T `search.title` }}" />
+                    <button type="submit" title="{{ T `search.title` }}" aria-label="{{ T `search.title` }}">
+                        {{ partial "helper/icon" "search" }}
+                    </button>
+                </p>
+            </form>
+
+            <div class="search-result">
+                <h3 class="search-result--title section-title"></h3>
+                <div class="search-result--list article-list--compact"></div>
+            </div>
+
+            <script>
+                window.searchResultTitleTemplate = "{{ T `search.resultTitle` }}";
+            </script>
+
+            {{- $opts := dict "minify" hugo.IsProduction "JSXFactory" "createElement" -}}
+            {{- $searchScript := resources.Get "ts/search.tsx" | js.Build $opts -}}
+            <script type="text/javascript" src="{{ $searchScript.RelPermalink }}" defer></script>
+        {{- end -}}
+    {{- end -}}
+    {{ partialCached "footer/footer" . }}
+{{ end }}
