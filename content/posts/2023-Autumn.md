@@ -2,6 +2,8 @@
 categories:
     - time
 date: 2023-09-01T09:14:46+08:00
+description: A short seasonal poem marking Autumn in 2023.
+keywords: autumn, 2023, seasonal poem
 lastmod: 2023-09-01T09:14:46+08:00
 tags:
     - time

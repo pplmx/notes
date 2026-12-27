@@ -19,7 +19,7 @@ title: 'Quick Start: SSP'
 
 SSP(`Self-Service Password`), is a tool for ldap to change password.
 
-## Prerequisite
+<h2 id="prerequisite">Prerequisite</h2>
 
 > - [Traefik on HTTP](https://blog.yoooo.fun/quick-start-1-traefik.html)
 >
@@ -96,7 +96,7 @@ $mail_address_use_ldap = true;
 
 > You should touch `ssp.yml` in traefik dir **dynamic-conf**.
 >
-> For Much more information, please reference the [Prerequisite](#Prerequisite).
+> For Much more information, please reference the [Prerequisite](#prerequisite).
 
 ```yaml
 http:

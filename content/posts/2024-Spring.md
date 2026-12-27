@@ -2,6 +2,8 @@
 categories:
     - time
 date: 2024-03-01T09:18:40+08:00
+description: A short seasonal poem marking Spring in 2024.
+keywords: spring, 2024, seasonal poem
 lastmod: 2024-03-01T09:18:40+08:00
 tags:
     - time

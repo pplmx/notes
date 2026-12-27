@@ -2,6 +2,8 @@
 categories:
     - time
 date: 2025-03-01T09:13:44+08:00
+description: A short seasonal poem marking Spring in 2025.
+keywords: spring, 2025, seasonal poem
 lastmod: 2025-03-01T09:13:44+08:00
 tags:
     - time

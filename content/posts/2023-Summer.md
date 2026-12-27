@@ -2,6 +2,8 @@
 categories:
     - time
 date: 2023-06-01T02:57:10+08:00
+description: A short seasonal poem marking Summer in 2023.
+keywords: summer, 2023, seasonal poem
 lastmod: 2023-06-01T02:57:10+08:00
 tags:
     - time

@@ -2,6 +2,8 @@
 categories:
     - time
 date: 2025-12-01T09:24:24+08:00
+description: A short seasonal poem marking Winter in 2025.
+keywords: winter, 2025, seasonal poem
 lastmod: 2025-12-01T09:24:24+08:00
 tags:
     - time

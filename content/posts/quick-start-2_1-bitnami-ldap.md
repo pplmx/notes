@@ -18,7 +18,7 @@ title: 'Quick Start: LDAP by Bitnami'
 
 # Quick Start: LDAP by Bitnami
 
-## Prerequisite
+<h2 id="prerequisite">Prerequisite</h2>
 
 > - [Traefik on HTTP](https://blog.yoooo.fun/quick-start-1-traefik.html)
 >
@@ -77,7 +77,7 @@ networks:
 
 > You should touch `ldap.yml` in traefik dir **dynamic-conf**.
 >
-> For much more information, please reference the [Prerequisite](#Prerequisite).
+> For much more information, please reference the [Prerequisite](#prerequisite).
 
 ```yaml
 http:

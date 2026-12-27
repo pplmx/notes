@@ -19,7 +19,7 @@ title: 'Quick Start: Gerrit'
 
 > **Note (2026-08-14):** Re-verified against current Gerrit `3.14.x`. The image tag is now pinned (`gerritcodereview/gerrit:3.14.2`); the two-step flow (`command: init`, then daemon) still matches the current image entrypoint. The `[index] type = LUCENE`, `[download] schema = http/ssh`, `[receive] enableSignedPush`, LDAP keys (`accountPattern`/`accountFullName`/`accountEmailAddress`) and `smtpEncryption = SSL` are all still valid settings in the 3.14 config docs. Note the current image runs as `gerrit` (uid 1000) by default and ships on ubuntu/almalinux bases — keep `user: root` here because the mounted `/opt/gerrit/*` volumes are root-owned. Plaintext `smtpPass` is a placeholder; use a real credential or docker secret.
 
-## Prerequisite
+<h2 id="prerequisite">Prerequisite</h2>
 
 > - [Traefik on HTTP](https://blog.yoooo.fun/quick-start-1-traefik.html)
 >
@@ -154,7 +154,7 @@ networks:
 
 > You should touch `gerrit.yml` in traefik dir **dynamic-conf**.
 >
-> For much more information, please reference the [Prerequisite](#Prerequisite).
+> For much more information, please reference the [Prerequisite](#prerequisite).
 
 ```yaml
 http:

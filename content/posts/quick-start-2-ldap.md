@@ -23,7 +23,7 @@ title: 'Quick Start: LDAP'
 If you want to use `bitnamic/openldap`,
 please follow this [Quick Start: LDAP by Bitnami](https://blog.yoooo.fun/quick-start-2_1-bitnami-ldap.html).
 
-## Prerequisite
+<h2 id="prerequisite">Prerequisite</h2>
 
 > - [Traefik on HTTP](https://blog.yoooo.fun/quick-start-1-traefik.html)
 >
@@ -80,7 +80,7 @@ networks:
 
 > You should touch `ldap.yml` in traefik dir **dynamic-conf**.
 >
-> For much more information, please reference the [Prerequisite](#Prerequisite).
+> For much more information, please reference the [Prerequisite](#prerequisite).
 
 ```yaml
 http:

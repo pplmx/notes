@@ -2,6 +2,8 @@
 categories:
     - time
 date: 2025-06-01T09:15:12+08:00
+description: A short seasonal poem marking Summer in 2025.
+keywords: summer, 2025, seasonal poem
 lastmod: 2025-06-01T09:15:12+08:00
 tags:
     - time
