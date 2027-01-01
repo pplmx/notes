@@ -29,7 +29,7 @@ jobs:
                 with:
                     # Since Hugo 0.170.0 there is a single edition (no extended) and Dart Sass is
                     # the only Sass transpiler, so it has to be installed separately.
-                    hugo-version: '0.173.1'
+                    hugo-version: '0.174.0'
                     dart-sass-version: '1.108.2'
 
             -   run: hugo --minify -F
